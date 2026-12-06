@@ -5,7 +5,7 @@ edition = "2024"
 
 [dependencies]
 anyhow = "1.0.100"
-astral-tokio-tar = "0.6"
+astral-tokio-tar = "0.7"
 async-compression = { version = "0.4.36", features = ["gzip", "tokio"] }
 bytes = "1.11.0"
 clap = { version = "4.5.53", features = ["derive"] }
