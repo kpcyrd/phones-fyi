@@ -40,6 +40,8 @@ async fn main() -> Result<()> {
 
             if let Some(path) = &devices_path {
                 plumbing::write_json(&path, &devices).await?;
+            } else {
+                warn!("Fetch successful to not saved to file");
             }
         }
         SubCommand::FetchKnox {
@@ -51,6 +53,8 @@ async fn main() -> Result<()> {
 
             if let Some(path) = &rules_path {
                 plumbing::write_toml(&path, &rules).await?;
+            } else {
+                warn!("Fetch successful to not saved to file");
             }
         }
         SubCommand::FetchLineage {
@@ -67,6 +71,10 @@ async fn main() -> Result<()> {
 
             if let Some(path) = &devices_path {
                 plumbing::write_json(&path, &devices).await?;
+            }
+
+            if vendors_path.is_none() && devices_path.is_none() {
+                warn!("Fetch successful to not saved to file");
             }
         }
     }

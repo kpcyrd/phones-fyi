@@ -36,7 +36,7 @@ pub async fn fetch(android_devices: &Path, html_file: Option<PathBuf>) -> Result
     let devices = plumbing::read_json::<_, Vec<Device>>(android_devices).await?;
 
     let text = fetch::fetch(URL, html_file.as_deref()).await?;
-    let response = serde_json::from_str::<Api>(&text)?;
+    let response = serde_json::from_str::<Api>(&text).context("Failed to parse API response")?;
 
     let mut rules = RulesFile::default();
     for row in response

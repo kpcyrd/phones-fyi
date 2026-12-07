@@ -9,7 +9,17 @@ pub async fn fetch(url: &str, file: Option<&Path>) -> Result<String> {
     let text = if let Some(file) = file {
         fs::read_to_string(file).await?
     } else {
-        reqwest::get(url).await?.text().await?
+        info!("Fetching url: {url:?}");
+        reqwest::Client::builder()
+            .user_agent("Mozilla/5.0 (X11; Linux x86_64; rv:161.0) Gecko/20100101 Firefox/161.0")
+            .build()?
+            .get(url)
+            .send()
+            .await?
+            .error_for_status()?
+            .text()
+            .await
+            .inspect(|text| debug!("Fetched {} bytes", text.len()))?
     };
     Ok(text)
 }

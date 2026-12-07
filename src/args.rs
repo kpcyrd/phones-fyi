@@ -4,7 +4,7 @@ use std::path::PathBuf;
 #[derive(Debug, Parser)]
 pub struct Args {
     /// Increase logging output
-    #[arg(short, long, action(ArgAction::Count))]
+    #[arg(short, long, global = true, action(ArgAction::Count))]
     pub verbose: u8,
     #[clap(subcommand)]
     pub subcommand: SubCommand,
