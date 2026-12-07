@@ -30,13 +30,13 @@ pub async fn generate(
 
     generate_assets(output, &html, style).await?;
 
-    let index = html.index(&vendors, devices)?;
+    let index = html.index(vendors, devices)?;
     fs::write(output.join("index.html"), index).await?;
 
     for dev in devices {
         let path = output.join("devices").join(&dev.item.codename);
         fs::create_dir_all(&path).await?;
-        let content = html.device(&vendors, &dev)?;
+        let content = html.device(vendors, dev)?;
         fs::write(path.join("index.html"), content).await?;
     }
 
@@ -74,6 +74,6 @@ pub async fn build(
         .collect::<Result<Vec<_>>>()?;
 
     let style = fs::read_to_string("assets/style.css").await?;
-    generate(&output, &style, &vendors, &devices).await?;
+    generate(output, &style, &vendors, &devices).await?;
     Ok(())
 }
