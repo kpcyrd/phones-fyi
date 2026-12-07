@@ -1,0 +1,584 @@
+[[rule]]
+devices = ["a55x"]
+categories = ["secure-boot"]
+class = "yes"
+conclusion = "Knox 3.13"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["a55x"]
+categories = ["hardware-keystore"]
+class = "yes"
+conclusion = "Knox 3.13)"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["dm1q"]
+categories = ["secure-boot"]
+class = "yes"
+conclusion = "Knox 3.13"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["dm1q"]
+categories = ["hardware-keystore"]
+class = "yes"
+conclusion = "Knox 3.13)"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["dm3q"]
+categories = ["secure-boot"]
+class = "yes"
+conclusion = "Knox 3.13"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["dm3q"]
+categories = ["hardware-keystore"]
+class = "yes"
+conclusion = "Knox 3.13)"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["q5q"]
+categories = ["secure-boot"]
+class = "yes"
+conclusion = "Knox 3.13"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["q5q"]
+categories = ["hardware-keystore"]
+class = "yes"
+conclusion = "Knox 3.13)"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["a53x"]
+categories = ["secure-boot"]
+class = "yes"
+conclusion = "Knox 3.12"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["a53x"]
+categories = [
+    "hardware-keystore",
+    "bfu-secure",
+    "afu-secure",
+]
+class = "partial"
+conclusion = "No Knox vault"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["a73xq"]
+categories = ["secure-boot"]
+class = "yes"
+conclusion = "Knox 3.12"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["a73xq"]
+categories = [
+    "hardware-keystore",
+    "bfu-secure",
+    "afu-secure",
+]
+class = "partial"
+conclusion = "No Knox vault"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["r0s"]
+categories = ["secure-boot"]
+class = "yes"
+conclusion = "Knox 3.12"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["r0s"]
+categories = ["hardware-keystore"]
+class = "yes"
+conclusion = "Knox 3.12)"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["b0s"]
+categories = ["secure-boot"]
+class = "yes"
+conclusion = "Knox 3.12"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["b0s"]
+categories = ["hardware-keystore"]
+class = "yes"
+conclusion = "Knox 3.12)"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["g0s"]
+categories = ["secure-boot"]
+class = "yes"
+conclusion = "Knox 3.12"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["g0s"]
+categories = ["hardware-keystore"]
+class = "yes"
+conclusion = "Knox 3.12)"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["a52sxq"]
+categories = ["secure-boot"]
+class = "yes"
+conclusion = "Knox 3.10"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["a52sxq"]
+categories = [
+    "hardware-keystore",
+    "bfu-secure",
+    "afu-secure",
+]
+class = "partial"
+conclusion = "No Knox vault"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["a72q"]
+categories = ["secure-boot"]
+class = "yes"
+conclusion = "Knox 3.10"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["a72q"]
+categories = [
+    "hardware-keystore",
+    "bfu-secure",
+    "afu-secure",
+]
+class = "partial"
+conclusion = "No Knox vault"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["a71"]
+categories = ["secure-boot"]
+class = "yes"
+conclusion = "Knox 3.9"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["a71"]
+categories = [
+    "hardware-keystore",
+    "bfu-secure",
+    "afu-secure",
+]
+class = "partial"
+conclusion = "No Knox vault"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["f62"]
+categories = ["secure-boot"]
+class = "yes"
+conclusion = "Knox 3.9"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["f62"]
+categories = [
+    "hardware-keystore",
+    "bfu-secure",
+    "afu-secure",
+]
+class = "partial"
+conclusion = "No Knox vault"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["m52xq"]
+categories = ["secure-boot"]
+class = "yes"
+conclusion = "Knox 3.9"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["m52xq"]
+categories = [
+    "hardware-keystore",
+    "bfu-secure",
+    "afu-secure",
+]
+class = "partial"
+conclusion = "No Knox vault"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["c1s"]
+categories = ["secure-boot"]
+class = "yes"
+conclusion = "Knox 3.9"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["c1s"]
+categories = [
+    "hardware-keystore",
+    "bfu-secure",
+    "afu-secure",
+]
+class = "partial"
+conclusion = "No Knox vault"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["x1s"]
+categories = ["secure-boot"]
+class = "yes"
+conclusion = "Knox 3.9"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["x1s"]
+categories = [
+    "hardware-keystore",
+    "bfu-secure",
+    "afu-secure",
+]
+class = "partial"
+conclusion = "No Knox vault"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["r8s"]
+categories = ["secure-boot"]
+class = "yes"
+conclusion = "Knox 3.9"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["r8s"]
+categories = [
+    "hardware-keystore",
+    "bfu-secure",
+    "afu-secure",
+]
+class = "partial"
+conclusion = "No Knox vault"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["z3s"]
+categories = ["secure-boot"]
+class = "yes"
+conclusion = "Knox 3.9"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["z3s"]
+categories = [
+    "hardware-keystore",
+    "bfu-secure",
+    "afu-secure",
+]
+class = "partial"
+conclusion = "No Knox vault"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["y2s"]
+categories = ["secure-boot"]
+class = "yes"
+conclusion = "Knox 3.9"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["y2s"]
+categories = [
+    "hardware-keystore",
+    "bfu-secure",
+    "afu-secure",
+]
+class = "partial"
+conclusion = "No Knox vault"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["a21s"]
+categories = ["secure-boot"]
+class = "yes"
+conclusion = "Knox 3.8"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["a21s"]
+categories = [
+    "hardware-keystore",
+    "bfu-secure",
+    "afu-secure",
+]
+class = "partial"
+conclusion = "No Knox vault"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["d1"]
+categories = ["secure-boot"]
+class = "yes"
+conclusion = "Knox 3.8"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["d1"]
+categories = [
+    "hardware-keystore",
+    "bfu-secure",
+    "afu-secure",
+]
+class = "partial"
+conclusion = "No Knox vault"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["d1"]
+categories = ["secure-boot"]
+class = "yes"
+conclusion = "Knox 3.8"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["d1"]
+categories = [
+    "hardware-keystore",
+    "bfu-secure",
+    "afu-secure",
+]
+class = "partial"
+conclusion = "No Knox vault"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["d1x"]
+categories = ["secure-boot"]
+class = "yes"
+conclusion = "Knox 3.8"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["d1x"]
+categories = [
+    "hardware-keystore",
+    "bfu-secure",
+    "afu-secure",
+]
+class = "partial"
+conclusion = "No Knox vault"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["d2s"]
+categories = ["secure-boot"]
+class = "yes"
+conclusion = "Knox 3.8"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["d2s"]
+categories = [
+    "hardware-keystore",
+    "bfu-secure",
+    "afu-secure",
+]
+class = "partial"
+conclusion = "No Knox vault"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["d2x"]
+categories = ["secure-boot"]
+class = "yes"
+conclusion = "Knox 3.8"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["d2x"]
+categories = [
+    "hardware-keystore",
+    "bfu-secure",
+    "afu-secure",
+]
+class = "partial"
+conclusion = "No Knox vault"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["d2x"]
+categories = ["secure-boot"]
+class = "yes"
+conclusion = "Knox 3.8"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["d2x"]
+categories = [
+    "hardware-keystore",
+    "bfu-secure",
+    "afu-secure",
+]
+class = "partial"
+conclusion = "No Knox vault"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["beyond1lte"]
+categories = ["secure-boot"]
+class = "yes"
+conclusion = "Knox 3.8"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["beyond1lte"]
+categories = [
+    "hardware-keystore",
+    "bfu-secure",
+    "afu-secure",
+]
+class = "partial"
+conclusion = "No Knox vault"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["beyond1lte"]
+categories = ["secure-boot"]
+class = "yes"
+conclusion = "Knox 3.8"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["beyond1lte"]
+categories = [
+    "hardware-keystore",
+    "bfu-secure",
+    "afu-secure",
+]
+class = "partial"
+conclusion = "No Knox vault"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["beyondx"]
+categories = ["secure-boot"]
+class = "yes"
+conclusion = "Knox 3.8"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["beyondx"]
+categories = [
+    "hardware-keystore",
+    "bfu-secure",
+    "afu-secure",
+]
+class = "partial"
+conclusion = "No Knox vault"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["beyond2lte"]
+categories = ["secure-boot"]
+class = "yes"
+conclusion = "Knox 3.8"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["beyond2lte"]
+categories = [
+    "hardware-keystore",
+    "bfu-secure",
+    "afu-secure",
+]
+class = "partial"
+conclusion = "No Knox vault"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["beyond2lte"]
+categories = ["secure-boot"]
+class = "yes"
+conclusion = "Knox 3.8"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["beyond2lte"]
+categories = [
+    "hardware-keystore",
+    "bfu-secure",
+    "afu-secure",
+]
+class = "partial"
+conclusion = "No Knox vault"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["beyond0lte"]
+categories = ["secure-boot"]
+class = "yes"
+conclusion = "Knox 3.8"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["beyond0lte"]
+categories = [
+    "hardware-keystore",
+    "bfu-secure",
+    "afu-secure",
+]
+class = "partial"
+conclusion = "No Knox vault"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["beyond0lte"]
+categories = ["secure-boot"]
+class = "yes"
+conclusion = "Knox 3.8"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["beyond0lte"]
+categories = [
+    "hardware-keystore",
+    "bfu-secure",
+    "afu-secure",
+]
+class = "partial"
+conclusion = "No Knox vault"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["m20lte"]
+categories = ["secure-boot"]
+class = "no"
+conclusion = "No"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+
+[[rule]]
+devices = ["m20lte"]
+categories = [
+    "hardware-keystore",
+    "bfu-secure",
+    "afu-secure",
+]
+class = "partial"
+conclusion = "No Knox vault"
+reference = "https://www.samsungknox.com/en/api/supported-devices?&limit=1000"
+

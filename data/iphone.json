@@ -1,5 +1,33 @@
 [
   {
+    "codename": "iphone-duo",
+    "name": "iPhone Duo",
+    "vendor_id": "apple",
+    "release_date": "2026-10-23",
+    "security_support": true
+  },
+  {
+    "codename": "iphone-18-pro",
+    "name": "iPhone 18 Pro",
+    "vendor_id": "apple",
+    "release_date": "2026-09-18",
+    "security_support": true
+  },
+  {
+    "codename": "iphone-18-pro-max",
+    "name": "iPhone 18 Pro Max",
+    "vendor_id": "apple",
+    "release_date": "2026-09-18",
+    "security_support": true
+  },
+  {
+    "codename": "iphone-17e",
+    "name": "iPhone 17e",
+    "vendor_id": "apple",
+    "release_date": "2026-03-11",
+    "security_support": true
+  },
+  {
     "codename": "iphone-17",
     "name": "iPhone 17",
     "vendor_id": "apple",
@@ -214,21 +242,21 @@
     "name": "iPhone XR",
     "vendor_id": "apple",
     "release_date": "2018-10-26",
-    "security_support": true
+    "security_support": false
   },
   {
     "codename": "iphone-xs",
     "name": "iPhone XS",
     "vendor_id": "apple",
     "release_date": "2018-09-21",
-    "security_support": true
+    "security_support": false
   },
   {
     "codename": "iphone-xs-max",
     "name": "iPhone XS Max",
     "vendor_id": "apple",
     "release_date": "2018-09-21",
-    "security_support": true
+    "security_support": false
   },
   {
     "codename": "iphone-8",

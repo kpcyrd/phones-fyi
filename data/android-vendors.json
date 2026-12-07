@@ -1,7 +1,23 @@
 {
+  "amazon": {
+    "id": "amazon",
+    "name": "Amazon"
+  },
   "asus": {
     "id": "asus",
     "name": "ASUS"
+  },
+  "ayn": {
+    "id": "ayn",
+    "name": "AYN"
+  },
+  "daylight": {
+    "id": "daylight",
+    "name": "Daylight"
+  },
+  "droidlogic": {
+    "id": "droidlogic",
+    "name": "DroidLogic"
   },
   "essential": {
     "id": "essential",
@@ -14,6 +30,10 @@
   "fairphone": {
     "id": "fairphone",
     "name": "Fairphone"
+  },
+  "freebox": {
+    "id": "freebox",
+    "name": "Freebox"
   },
   "google": {
     "id": "google",
@@ -47,6 +67,14 @@
     "id": "oneplus",
     "name": "OnePlus"
   },
+  "onn": {
+    "id": "onn",
+    "name": "onn."
+  },
+  "osom": {
+    "id": "osom",
+    "name": "OSOM"
+  },
   "razer": {
     "id": "razer",
     "name": "Razer"
@@ -55,13 +83,25 @@
     "id": "realme",
     "name": "Realme"
   },
+  "retroid-pocket": {
+    "id": "retroid-pocket",
+    "name": "Retroid Pocket"
+  },
   "samsung": {
     "id": "samsung",
     "name": "Samsung"
   },
+  "sdmc": {
+    "id": "sdmc",
+    "name": "SDMC"
+  },
   "shift": {
     "id": "shift",
     "name": "SHIFT"
+  },
+  "smartisan": {
+    "id": "smartisan",
+    "name": "Smartisan"
   },
   "solana": {
     "id": "solana",
@@ -78,6 +118,10 @@
   "xiaomi": {
     "id": "xiaomi",
     "name": "Xiaomi"
+  },
+  "zinwa": {
+    "id": "zinwa",
+    "name": "Zinwa"
   },
   "zte": {
     "id": "zte",
